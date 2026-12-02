@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Michael L. Bangura | Senior Systems Developer & Software Engineer</title>
+  <meta name="description" content="Portfolio of Michael L. Bangura, Senior Systems Developer, software engineer and founder building digital products, business platforms and operational systems.">
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#ADC6FF',
+            'on-primary': '#002E6A',
+            'primary-container': '#4D8EFF',
+            'on-primary-container': '#001C46',
+            secondary: '#B1C6F9',
+            'on-secondary': '#182F59',
+            'secondary-container': '#304671',
+            'on-secondary-container': '#9FB5E7',
+            tertiary: '#FFB786',
+            'on-tertiary': '#502400',
+            error: '#FFB4AB',
+            'on-error': '#690005',
+            'error-container': '#93000A',
+            'on-error-container': '#FFDAD6',
+            success: '#34D399',
+            'on-success': '#022C22',
+            background: '#10131A',
+            'on-background': '#E1E2EC',
+            surface: '#10131A',
+            'surface-dim': '#0B0E15',
+            'surface-bright': '#363941',
+            'surface-container-lowest': '#0B0E15',
+            'surface-container-low': '#191B23',
+            'surface-container': '#1D2027',
+            'surface-container-high': '#272A31',
+            'surface-container-highest': '#32353C',
+            'on-surface': '#E1E2EC',
+            'surface-variant': '#424754',
+            'on-surface-variant': '#C2C6D6',
+            outline: '#8C909F',
+            'outline-variant': '#2E3340',
+            'inverse-surface': '#E1E2EC',
+            'inverse-on-surface': '#2E3038',
+            scrim: '#000000'
+          },
+          borderRadius: {
+            sm: '6px',
+            DEFAULT: '8px',
+            md: '12px',
+            lg: '16px',
+            xl: '20px',
+            full: '9999px'
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section-sm': '64px',
+            'section-lg': '112px',
+            'page-margin': '24px'
+          },
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'sans-serif'],
+            headline: ['"Plus Jakarta Sans"', 'sans-serif'],
+            title: ['"Inter"', 'sans-serif'],
+            body: ['"Inter"', 'sans-serif'],
+            label: ['"Inter"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          },
+          fontSize: {
+            'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '700' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '700' }],
+            'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.8px', fontWeight: '700' }],
+            'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '600' }],
+            'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+            'title-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+            'body-lg': ['18px', { lineHeight: '28px', fontWeight: '400' }],
+            'body-md': ['15px', { lineHeight: '24px', fontWeight: '400' }],
+            'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+            'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '500' }],
+            'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }]
+          },
+          transitionDuration: {
+            'state-change': '150ms',
+            'surface-enter': '300ms',
+            'surface-exit': '200ms'
+          },
+          transitionTimingFunction: {
+            'state-change': 'ease-out',
+            'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+            'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+
+    .subtle-grid-bg {
+      background-color: #0B0E15;
+      background-image:
+        radial-gradient(ellipse 75% 55% at 50% 0%, rgba(77, 142, 255, 0.12) 0%, rgba(16, 19, 26, 0) 72%),
+        linear-gradient(to right, rgba(46, 51, 64, 0.24) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(46, 51, 64, 0.24) 1px, transparent 1px);
+      background-size: 100% 100%, 48px 48px, 48px 48px;
+    }
+
+    /* Mobile menu */
+    #mobile-menu {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 300ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    #mobile-menu.open {
+      max-height: 480px;
+    }
+    #mobile-menu a {
+      display: block;
+      padding: 0.75rem 1.5rem;
+      border-bottom: 1px solid #2E3340;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 767px) {
+      .desktop-nav { display: none; }
+      .mobile-grid { grid-template-columns: 1fr !important; }
+      .mobile-span-full { grid-column: 1 / -1 !important; }
+      .mobile-stack { flex-direction: column !important; align-items: stretch !important; }
+      .mobile-hide { display: none !important; }
+      .mobile-full { width: 100% !important; }
+      .mobile-padding { padding-left: 20px !important; padding-right: 20px !important; }
+
+      /* Hero code panel: prevent overflow on small screens */
+      .hero-code-panel pre {
+        font-size: 11px !important;
+        line-height: 1.5 !important;
+      }
+
+      /* Reduce excessive side padding */
+      .max-w-6xl, .max-w-7xl {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+      }
+
+      /* Profile image in hero */
+      .hero-portrait img {
+        height: 220px !important;
+      }
+
+      /* Make buttons full-width on very small screens */
+      .btn-block-mobile {
+        width: 100% !important;
+        justify-content: center !important;
+      }
+    }
+
+    @media (max-width: 480px) {
+      /* Stack the contact form two-column rows */
+      .contact-form-row {
+        grid-template-columns: 1fr !important;
+      }
+      /* Footer nav wraps */
+      .footer-nav {
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+<div class="min-h-screen flex flex-col relative overflow-x-hidden">
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 w-full bg-surface-container-lowest/90 backdrop-blur-xl border-b border-outline-variant">
+    <div class="max-w-6xl mx-auto h-16 flex items-center justify-between gap-4">
+      <a href="#home" class="flex items-center gap-2 text-on-surface min-w-0">
+        <span class="w-8 h-8 shrink-0 rounded-DEFAULT bg-surface-container border border-outline-variant flex items-center justify-center font-mono text-mono-sm text-primary">&lt;/&gt;</span>
+        <span class="font-headline text-title-md truncate">Michael L. Bangura</span>
+      </a>
+
+      <nav aria-label="Primary" class="desktop-nav flex items-center gap-gutter-lg">
+        <a href="#home" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors">Home</a>
+        <a href="#about" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors">About</a>
+        <a href="#skills" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors">Skills</a>
+        <a href="#projects" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors">Projects</a>
+        <a href="#experience" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors">Experience</a>
+        <a href="#contact" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="#contact" class="desktop-nav inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg whitespace-nowrap hover:bg-primary-container transition-colors">
+          Let's Talk
+        </a>
+
+        <!-- Mobile menu toggle -->
+        <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-surface-container border border-outline-variant text-on-surface hover:bg-surface-container-high transition-colors">
+          <span class="material-symbols-outlined" id="mobile-menu-icon">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu panel -->
+    <nav id="mobile-menu" aria-label="Mobile" class="md:hidden bg-surface-container-lowest border-t border-outline-variant">
+      <a href="#home" class="font-label text-label-lg text-on-surface">Home</a>
+      <a href="#about" class="font-label text-label-lg text-on-surface-variant">About</a>
+      <a href="#skills" class="font-label text-label-lg text-on-surface-variant">Skills</a>
+      <a href="#projects" class="font-label text-label-lg text-on-surface-variant">Projects</a>
+      <a href="#experience" class="font-label text-label-lg text-on-surface-variant">Experience</a>
+      <a href="#contact" class="font-label text-label-lg text-on-surface-variant">Contact</a>
+      <a href="#contact" class="font-label text-label-lg text-primary">Let's Talk &rarr;</a>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- 1. Hero -->
+    <section id="home" class="relative subtle-grid-bg border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 md:px-gutter-xl pt-12 md:pt-20 pb-12 md:pb-20 flex flex-col items-center text-center gap-gutter-lg">
+
+        <div class="inline-flex items-center gap-gutter-sm px-3.5 py-1.5 rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-sm">
+          <span class="w-2 h-2 rounded-full bg-success"></span>
+          <span>Building Products & Digital Systems</span>
+        </div>
+
+        <p class="font-mono text-mono-sm text-primary uppercase">
+          SENIOR SYSTEMS DEVELOPER & SOFTWARE ENGINEER
+        </p>
+
+        <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance max-w-4xl">
+          Building Digital Solutions That Turn Ideas Into Reality.
+        </h1>
+
+        <p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-2xl">
+          I'm Michael L. Bangura, a software developer and entrepreneur focused on designing and building web applications, business platforms, and operational systems that solve practical problems.
+        </p>
+
+        <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-gutter-md pt-gutter-sm w-full sm:w-auto">
+          <a href="#projects" class="btn-block-mobile inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors">
+            Explore My Work
+            <span class="material-symbols-outlined text-lg">arrow_downward</span>
+          </a>
+          <a href="#contact" class="btn-block-mobile inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-surface-container border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-high transition-colors">
+            Let's Work Together
+          </a>
+        </div>
+
+        <!-- Hero composition -->
+        <div class="w-full max-w-6xl mt-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-gutter-sm items-stretch text-left">
+
+          <!-- Code panel -->
+          <div class="md:col-span-8 hero-code-panel rounded-md bg-surface-container-lowest/95 border border-outline-variant overflow-hidden flex flex-col">
+            <div class="card relative overflow-hidden rounded-2xl p-4 sm:p-5 shadow-2xl">
+
+              <div class="flex items-center justify-between border-b border-zinc-500 pb-4 gap-3">
+                <div class="flex items-center gap-2 min-w-0">
+                  <span class="h-2.5 w-2.5 rounded-full bg-rose-400/80 shrink-0"></span>
+                  <span class="h-2.5 w-2.5 rounded-full bg-amber-300/80 shrink-0"></span>
+                  <span class="h-2.5 w-2.5 rounded-full bg-emerald-400/80 shrink-0"></span>
+                  <span class="ml-1 sm:ml-2 font-mono text-[10px] sm:text-[11px] text-slate-500 truncate">
+                    developer.profile.js
+                  </span>
+                </div>
+                <span class="font-mono text-[10px] text-primary shrink-0">PROFILE</span>
+              </div>
+
+              <pre class="overflow-x-auto py-5 sm:py-6 font-mono text-xs leading-7 text-slate-300 sm:text-sm"><code><span class="text-blue-300">const</span> developer = {
+  name: <span class="text-amber-200">"Michael L. Bangura"</span>,
+  role: <span class="text-amber-200">"Software Engineer & Web Developer"</span>,
+  founder: <span class="text-amber-200">"Ventora Technologies | Source Technologies"</span>,
+  location: <span class="text-amber-200">"Sierra Leone"</span>,
+
+  focus: [
+    <span class="text-amber-200">"Web Applications"</span>,
+    <span class="text-amber-200">"Business Platforms"</span>,
+    <span class="text-amber-200">"Workflow Systems"</span>
+  ],
+
+  mindset: <span class="text-amber-200">"Build with purpose."</span>
+};</code></pre>
+
+              <div class="grid grid-cols-2 gap-3 border-t border-zinc-500 pt-4">
+                <div class="rounded-lg bg-slate-950/50 p-3">
+                  <p class="font-mono text-[10px] uppercase tracking-wider text-slate-500">Approach</p>
+                  <p class="mt-1 text-sm font-medium text-slate-200">Product-minded engineering</p>
+                </div>
+                <div class="rounded-lg bg-slate-950/50 p-3">
+                  <p class="font-mono text-[10px] uppercase tracking-wider text-slate-500">Focus</p>
+                  <p class="mt-1 text-sm font-medium text-slate-200">Concept to deployment</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Portrait card -->
+          <div class="md:col-span-4 hero-portrait rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-md">
+            <img src="founder.jpg" alt="Portrait of Michael L. Bangura" class="w-full h-56 sm:h-64 md:h-full object-cover object-top rounded-sm border border-outline-variant">
+            <div class="flex flex-col gap-1">
+              <span class="font-mono text-mono-sm text-primary uppercase">Software Developer & Founder</span>
+              <p class="font-body text-body-sm text-on-surface-variant">
+                Building systems, developing products, and supporting ventures from concept to implementation.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#about" aria-label="Scroll to About section" class="mt-gutter-md inline-flex flex-col items-center gap-1 text-outline hover:text-primary transition-colors">
+          <span class="font-mono text-mono-sm uppercase">Scroll</span>
+          <span class="material-symbols-outlined text-lg">keyboard_arrow_down</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. About -->
+    <section id="about" class="py-14 md:py-section-lg border-b border-outline-variant">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6 md:px-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-gutter-xl items-center">
+        <div class="md:col-span-5">
+          <div class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-md">
+            <img src="founder.jpg" alt="Michael L. Bangura" class="w-full h-auto max-h-[480px] object-cover rounded-lg">
+          </div>
+        </div>
+
+        <div class="md:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <p class="font-mono text-mono-sm text-primary uppercase">01 / Profile</p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md max-w-prose">
+            <p class="font-body text-body-lg text-on-surface text-pretty">
+              I'm Michael L. Bangura, a software developer and entrepreneur passionate about technology, problem-solving, and building digital products that create meaningful value.
+            </p>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">
+              I currently work as a Senior Systems Developer at Marampa Mines Limited, where my work involves developing and supporting systems that address business and operational needs. My experience spans frontend development, backend engineering, database design, and the development of internal business applications.
+            </p>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">
+              I am also the founder of Ventora Technologies Limited, an initiative focused on helping founders access the tools, knowledge, capital, and support needed to build and grow ventures.
+            </p>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">
+              I approach software development with a product mindset: understand the problem, design a practical solution, build with purpose, and keep improving.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-3 gap-3 sm:gap-gutter-md pt-gutter-sm">
+            <div class="p-gutter-md rounded-md bg-surface-container-low border border-outline-variant flex flex-col items-center gap-1 text-center">
+              <span class="font-headline text-headline-md text-on-surface">3</span>
+              <span class="font-body text-body-sm text-on-surface-variant">Professional Roles</span>
+            </div>
+            <div class="p-gutter-md rounded-md bg-surface-container-low border border-outline-variant flex flex-col items-center gap-1 text-center">
+              <span class="font-headline text-headline-md text-on-surface">4</span>
+              <span class="font-body text-body-sm text-on-surface-variant">Featured Projects</span>
+            </div>
+            <div class="p-gutter-md rounded-md bg-surface-container-low border border-outline-variant flex flex-col items-center gap-1 text-center">
+              <span class="font-headline text-headline-md text-on-surface">1</span>
+              <span class="font-body text-body-sm text-on-surface-variant">Venture Founded</span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-md pt-gutter-xs">
+            <button type="button" id="cv-download-btn" class="btn-block-mobile inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-surface-container border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-high hover:border-primary/50 transition-colors">
+              <span class="material-symbols-outlined text-lg text-primary">download</span>
+              Download CV
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills -->
+    <section id="skills" class="py-14 md:py-section-lg border-b border-outline-variant bg-surface-dim">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6 md:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <p class="font-mono text-mono-sm text-primary uppercase">02 / Capabilities</p>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Technical Skills</h2>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty">
+            A practical engineering toolkit spanning frontend development, backend systems, database technologies, and software delivery tools.
+          </p>
+        </div>
+        <div id="skills-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-gutter-lg items-stretch"></div>
+      </div>
+    </section>
+
+    <!-- 4. Projects -->
+    <section id="projects" class="py-14 md:py-section-lg border-b border-outline-variant">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6 md:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <p class="font-mono text-mono-sm text-primary uppercase">03 / Portfolio</p>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Selected Works</h2>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty">
+            A selection of platforms and software solutions spanning entrepreneurship, business operations, e-commerce, and enterprise workflows.
+          </p>
+        </div>
+        <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-gutter-xl items-stretch"></div>
+      </div>
+    </section>
+
+    <!-- 5. Experience -->
+    <section id="experience" class="py-14 md:py-section-lg border-b border-outline-variant bg-surface-dim">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6 md:px-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-gutter-xl">
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <p class="font-mono text-mono-sm text-primary uppercase">04 / Career</p>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Where I've Worked</h2>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty">
+            Professional experience across systems development, frontend engineering, and web application development.
+          </p>
+        </div>
+        <div id="experience-timeline" class="md:col-span-8 flex flex-col gap-gutter-lg md:border-l md:border-outline-variant md:pl-gutter-xl"></div>
+      </div>
+    </section>
+
+    <!-- 6. Services -->
+    <section id="services" class="py-14 md:py-section-lg border-b border-outline-variant">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6 md:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <p class="font-mono text-mono-sm text-primary uppercase">05 / Services</p>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">What I Can Help You Build</h2>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty">
+            Software development and technical support for startups, growing businesses, and teams seeking practical digital solutions.
+          </p>
+        </div>
+        <div id="services-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-gutter-lg items-stretch"></div>
+      </div>
+    </section>
+
+    <!-- 7. Contact -->
+    <section id="contact" class="py-14 md:py-section-lg bg-surface-dim">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6 md:px-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-gutter-xl items-start">
+        <div class="md:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <p class="font-mono text-mono-sm text-primary uppercase">06 / Contact</p>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+              Have an Idea? Let's Build Something Great.
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">
+              Whether you're building a new product, improving an existing platform, or exploring an exciting idea, I'd be glad to hear about it.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md pt-gutter-sm">
+            <div class="p-gutter-md rounded-DEFAULT bg-surface-container-low border border-outline-variant flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-primary text-xl">mail</span>
+              <div class="flex flex-col min-w-0">
+                <span class="font-label text-label-sm text-outline">Email</span>
+                <a id="contact-email" href="#" class="font-body text-body-md text-on-surface hover:text-primary transition-colors break-all">Set your email in the configuration</a>
+              </div>
+            </div>
+
+            <div class="p-gutter-md rounded-DEFAULT bg-surface-container-low border border-outline-variant flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-primary text-xl">location_on</span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-outline">Location</span>
+                <span class="font-body text-body-md text-on-surface">Freetown, Sierra Leone</span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2 pt-gutter-xs">
+              <a id="github-link" href="https://github.com/micdev123" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-gutter-md py-2.5 rounded-DEFAULT bg-surface-container border border-outline-variant font-label text-label-sm text-on-surface hover:border-primary/50 transition-colors">
+                <span class="material-symbols-outlined text-base text-primary">code</span>
+                GitHub
+              </a>
+              <a id="linkedin-link" href="https://www.linkedin.com/in/michael-l-bangura-2a52a724a" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-gutter-md py-2.5 rounded-DEFAULT bg-surface-container border border-outline-variant font-label text-label-sm text-on-surface hover:border-primary/50 transition-colors">
+                <span class="material-symbols-outlined text-base text-primary">work</span>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="md:col-span-7 p-5 sm:p-gutter-xl rounded-md bg-surface-container-low border border-outline-variant">
+          <form id="contact-form" class="flex flex-col gap-gutter-md">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md contact-form-row">
+              <label class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm text-on-surface-variant">Full Name</span>
+                <input id="field-name" name="name" type="text" required placeholder="Your full name" class="w-full px-gutter-md py-3 rounded-DEFAULT bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+              </label>
+              <label class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm text-on-surface-variant">Email Address</span>
+                <input id="field-email" name="email" type="email" required placeholder="you@company.com" class="w-full px-gutter-md py-3 rounded-DEFAULT bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md contact-form-row">
+              <label class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm text-on-surface-variant">Subject</span>
+                <input id="field-subject" name="subject" type="text" required placeholder="Project inquiry" class="w-full px-gutter-md py-3 rounded-DEFAULT bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+              </label>
+              <label class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm text-on-surface-variant">Project Type</span>
+                <select id="field-type" name="projectType" class="w-full px-gutter-md py-3 rounded-DEFAULT bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                  <option value="Web Application">Web Application</option>
+                  <option value="SaaS Platform">SaaS Platform</option>
+                  <option value="Full-Stack System">Full-Stack System</option>
+                  <option value="API & Backend">API & Backend</option>
+                  <option value="E-commerce Platform">E-commerce Platform</option>
+                  <option value="Business Automation">Business Automation</option>
+                  <option value="Technical Consultation">Technical Consultation</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm text-on-surface-variant">Message</span>
+              <textarea id="field-message" name="message" rows="4" required placeholder="Tell me about your product goals, timeline, and scope..." class="w-full px-gutter-md py-3 rounded-DEFAULT bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"></textarea>
+            </label>
+
+            <div id="form-feedback" class="hidden p-gutter-md rounded-DEFAULT text-body-sm font-body" role="status" aria-live="polite"></div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 sm:gap-gutter-md pt-gutter-xs">
+              <span class="font-body text-body-sm text-outline">Your email application will open to send your message.</span>
+              <button id="submit-btn" type="submit" class="btn-block-mobile inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg whitespace-nowrap hover:bg-primary-container transition-colors">
+                Send Message
+                <span class="material-symbols-outlined text-lg">send</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-outline-variant bg-surface-container-lowest py-10 md:py-gutter-xl">
+    <div class="max-w-6xl mx-auto px-5 sm:px-6 md:px-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6 md:gap-gutter-lg">
+        <div class="flex flex-col gap-1">
+          <span class="font-headline text-title-md text-on-surface">Michael L. Bangura</span>
+          <p class="font-body text-body-sm text-on-surface-variant">Designed with intention. Built with code.</p>
+        </div>
+
+        <nav aria-label="Footer" class="footer-nav flex flex-wrap items-center gap-x-4 gap-y-2">
+          <a href="#about" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">About</a>
+          <a href="#skills" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Skills</a>
+          <a href="#projects" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Projects</a>
+          <a href="#experience" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Experience</a>
+          <a href="#contact" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Contact</a>
+        </nav>
+
+        <a href="#home" aria-label="Back to top" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-DEFAULT bg-surface-container border border-outline-variant font-label text-label-sm text-on-surface-variant hover:text-on-surface hover:border-primary/50 transition-colors self-start md:self-auto">
+          Back to Top
+          <span class="material-symbols-outlined text-base">arrow_upward</span>
+        </a>
+      </div>
+
+      <div class="pt-gutter-md border-t border-outline-variant flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-outline font-body text-body-sm">
+        <span>&copy; <span id="copyright-year"></span> Michael L. Bangura. All rights reserved.</span>
+        <span class="font-mono text-mono-sm">Built for performance & accessibility</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div id="project-modal" class="hidden fixed inset-0 z-50 bg-scrim/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-gutter-lg" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="w-full max-w-3xl max-h-[92vh] sm:max-h-[90vh] overflow-y-auto rounded-lg bg-surface-container-low border border-outline-variant flex flex-col">
+      <div class="sticky top-0 z-10 px-4 sm:px-gutter-lg py-gutter-md bg-surface-container-low/95 backdrop-blur-md border-b border-outline-variant flex items-start sm:items-center justify-between gap-3">
+        <div class="flex flex-col min-w-0">
+          <span id="modal-category" class="font-mono text-mono-sm text-primary uppercase"></span>
+          <h3 id="modal-title" class="font-headline text-headline-sm text-on-surface truncate"></h3>
+        </div>
+        <button type="button" id="modal-close-btn" aria-label="Close case study" class="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-lg">close</span>
+        </button>
+      </div>
+
+      <div class="p-4 sm:p-gutter-lg flex flex-col gap-gutter-lg">
+        <img id="modal-image" src="" alt="" class="w-full h-48 sm:h-64 object-cover rounded-md border border-outline-variant">
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <div class="p-gutter-md rounded-DEFAULT bg-surface-container border border-outline-variant flex flex-col gap-1">
+            <span class="font-mono text-mono-sm text-primary uppercase">My Role</span>
+            <p id="modal-role" class="font-body text-body-sm text-on-surface"></p>
+          </div>
+          <div class="p-gutter-md rounded-DEFAULT bg-surface-container border border-outline-variant flex flex-col gap-1">
+            <span class="font-mono text-mono-sm text-primary uppercase">Technologies Used</span>
+            <div id="modal-tech" class="flex flex-wrap gap-1.5 pt-1"></div>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <div><h4 class="font-title text-title-md text-on-surface mb-1">Overview</h4><p id="modal-overview" class="font-body text-body-md text-on-surface-variant text-pretty"></p></div>
+          <div><h4 class="font-title text-title-md text-on-surface mb-1">Problem</h4><p id="modal-problem" class="font-body text-body-md text-on-surface-variant text-pretty"></p></div>
+          <div><h4 class="font-title text-title-md text-on-surface mb-1">Solution</h4><p id="modal-solution" class="font-body text-body-md text-on-surface-variant text-pretty"></p></div>
+          <div><h4 class="font-title text-title-md text-on-surface mb-1">Technical Implementation</h4><p id="modal-implementation" class="font-body text-body-md text-on-surface-variant text-pretty"></p></div>
+          <div><h4 class="font-title text-title-md text-on-surface mb-1">Challenges & Scope</h4><p id="modal-outcomes" class="font-body text-body-md text-on-surface-variant text-pretty"></p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="hidden fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 z-50 px-gutter-md py-3 rounded-DEFAULT bg-surface-container border border-primary/50 text-on-surface font-body text-body-sm" role="status" aria-live="polite"></div>
+
+</div>
+
+<script>
+/*
+|--------------------------------------------------------------------------
+| PERSONAL CONFIGURATION
+|--------------------------------------------------------------------------
+*/
+const SITE_CONFIG = {
+  email: "michlawbang123@mail.com",
+  github: "https://github.com/micdev123",
+  linkedin: "https://www.linkedin.com/in/michael-l-bangura-2a52a724a",
+  cvUrl: "Michael-Resume.pdf"
+};
+
+/*
+|--------------------------------------------------------------------------
+| PORTFOLIO CONTENT
+|--------------------------------------------------------------------------
+*/
+const PORTFOLIO_DATA = {
+  skills: [
+    {
+      category: "Frontend Development",
+      icon: "devices",
+      items: [
+        "HTML5", "CSS3", "JavaScript", "React.js", "Next.js",
+        "React Native", "Tailwind CSS", "shadcn/ui",
+        "Zustand", "TanStack Query"
+      ]
+    },
+    {
+      category: "Backend Development",
+      icon: "dns",
+      items: [
+        "Node.js", "Express.js", "PHP", "Python", "Go",
+        "REST APIs", "API Integration"
+      ]
+    },
+    {
+      category: "Database & Data",
+      icon: "database",
+      items: [
+        "MySQL", "MongoDB", "Microsoft SQL Server",
+        "SQL", "NoSQL", "Database Design"
+      ]
+    },
+    {
+      category: "Tools & Technologies",
+      icon: "terminal",
+      items: [
+        "Git", "GitHub", "Docker", "Vercel",
+        "Postman", "AI-assisted Development"
+      ]
+    }
+  ],
+
+  projects: [
+    {
+      id: "ventora",
+      number: "01",
+      category: "Venture Ecosystem",
+      title: "Ventora Platform",
+      description: "A venture ecosystem platform designed to connect founders, investors, and partners while supporting startups from idea to scale.",
+      image: "ventora.png",
+      tech: ["React.js", "Next.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
+      role: "Founder & Product Builder",
+      overview: "Ventora is being developed as a digital ecosystem for founders and the wider startup community. It brings venture discovery, fundraising, learning resources, and ecosystem collaboration into one environment.",
+      problem: "Founders in emerging markets often face fragmented access to capital, business knowledge, relevant networks, and long-term venture support.",
+      solution: "Ventora is designed to provide founders with a structured environment for building ventures, accessing opportunities, connecting with investors, and engaging with ecosystem partners.",
+      implementation: "The platform includes venture profiles, founder and investor experiences, fundraising workflows, learning resources, and partner-oriented processes. Its application stack includes React, Next.js, Express, MongoDB, and Tailwind CSS.",
+      outcomes: "Ventora is an ongoing product initiative. Its features and workflows are being developed iteratively; no unverified user, funding, or growth figures are claimed.",
+      liveUrl: "",
+      sourceUrl: ""
+    },
+    {
+      id: "source",
+      number: "02",
+      category: "Business Technology",
+      title: "Source Technologies",
+      description: "A business technology initiative focused on developing practical digital solutions and technology-driven services.",
+      image: "source.png",
+      tech: ["JavaScript", "Web Technologies", "Digital Solutions"],
+      role: "Software Developer / Project Contributor",
+      overview: "Source Technologies is one of the projects included in my software and business technology portfolio.",
+      problem: "Businesses need accessible technology solutions that help them organize information, improve processes, and make better use of digital tools.",
+      solution: "The project is positioned around practical technology services and digital solutions. Specific product features should be added as the project scope is finalized.",
+      implementation: "The technical implementation and confirmed technology stack can be expanded here as the project details are finalized.",
+      outcomes: "Project-specific results and delivery milestones can be added when verified.",
+      liveUrl: "",
+      sourceUrl: ""
+    },
+    {
+      id: "ecommerce",
+      number: "03",
+      category: "E-commerce",
+      title: "Multi-vendor E-commerce Platform",
+      description: "A multi-vendor online shopping concept designed to bring multiple sellers and their products into a shared digital marketplace.",
+      image: "eshop.png",
+      tech: ["Web Development", "JavaScript", "Frontend Development"],
+      role: "Software Developer",
+      overview: "A multi-vendor e-commerce project focused on providing a shared online marketplace for multiple sellers.",
+      problem: "Independent sellers need digital channels through which they can present products and reach customers.",
+      solution: "The project explores a marketplace model where multiple vendors can participate in one online shopping experience.",
+      implementation: "The implementation details and confirmed technology stack can be updated as the project develops.",
+      outcomes: "Project status, deployed features, and verified outcomes can be added when available.",
+      liveUrl: "",
+      sourceUrl: ""
+    },
+    {
+      id: "mml-signing",
+      number: "04",
+      category: "Enterprise Workflow",
+      title: "MML Signing Platform",
+      description: "An internal document workflow solution intended to support document circulation, review, approval, and signing processes.",
+      image: "mml_sign.png",
+      tech: ["Web Development", "JavaScript", "Workflow Systems"],
+      role: "Systems Developer",
+      overview: "A document-signing and workflow initiative intended as an alternative to conventional document circulation tools for internal business processes.",
+      problem: "Document-based approval processes can involve multiple people, handoffs, and follow-ups, making it difficult to maintain a clear workflow.",
+      solution: "The platform is intended to organize document circulation and provide a more structured process for review, approval, and signing.",
+      implementation: "The solution is approached as a workflow application. Specific architecture, integrations, security controls, and signing capabilities should be documented as they are confirmed.",
+      outcomes: "The project is presented as an internal workflow initiative. No legal-compliance or production-security claims are made here.",
+      liveUrl: "",
+      sourceUrl: ""
+    }
+  ],
+
+  experience: [
+    {
+      company: "Marampa Mines Limited",
+      location: "Sierra Leone",
+      summary: "Develop and support business-critical systems across the organization, spanning application development, workflow automation, data management, and operational tooling.",
+      positions: [
+        {
+          title: "Senior Systems Developer",
+          period: "Current",
+          responsibilities: [
+            "Lead the development and ongoing support of internal software systems that address organizational and operational requirements.",
+            "Design and implement business applications, workflow systems, and data-driven tools used across departments.",
+            "Translate operational needs into practical technical solutions, from requirements gathering through deployment and maintenance.",
+            "Maintain and improve existing systems, resolving issues and evolving functionality as business processes change."
+          ],
+          achievements: "Own end-to-end delivery of internal systems and digital process improvements across the organization.",
+          tech: ["JavaScript", "React", "Next.js", "Node.js", "SQL", "MongoDB"]
+        }
+      ]
+    },
+    {
+      company: "GrowTech",
+      location: "Sierra Leone",
+      summary: "Contributed to frontend development and the implementation of user-facing web interfaces.",
+      positions: [
+        {
+          title: "Front-End Developer",
+          period: "Dates not specified",
+          responsibilities: [
+            "Built and implemented web interfaces using modern frontend technologies.",
+            "Applied web development practices to improve user-facing experiences and application usability."
+          ],
+          achievements: "Delivered frontend development work and contributed to practical web application delivery.",
+          tech: ["HTML", "CSS", "JavaScript", "React"]
+        }
+      ]
+    },
+    {
+      company: "ReCentDST SL LTD",
+      location: "Sierra Leone",
+      summary: "Gained foundational professional experience in web development and software implementation.",
+      positions: [
+        {
+          title: "Web Developer Intern",
+          period: "Dates not specified",
+          responsibilities: [
+            "Developed practical web development skills through hands-on implementation work.",
+            "Worked with core web technologies while building professional software engineering habits."
+          ],
+          achievements: "Built a practical foundation in web development through an internship role.",
+          tech: ["HTML", "CSS", "JavaScript", "PHP"]
+        }
+      ]
+    }
+  ],
+
+  services: [
+    {
+      icon: "web",
+      title: "Web Application Development",
+      desc: "Building modern, responsive, and maintainable web applications."
+    },
+    {
+      icon: "layers",
+      title: "Full-Stack Development",
+      desc: "Developing complete applications across frontend interfaces, backend services, and databases."
+    },
+    {
+      icon: "brush",
+      title: "Frontend Development",
+      desc: "Creating intuitive, accessible, and responsive user interfaces."
+    },
+    {
+      icon: "api",
+      title: "Backend & API Development",
+      desc: "Building backend services, REST APIs, and application integrations."
+    },
+    {
+      icon: "storage",
+      title: "Database Design",
+      desc: "Structuring and managing relational and NoSQL data systems."
+    },
+    {
+      icon: "deployed_code",
+      title: "Business & SaaS Solutions",
+      desc: "Developing software solutions that address business and operational challenges."
+    }
+  ]
+};
+
+/*
+|--------------------------------------------------------------------------
+| MOBILE MENU
+|--------------------------------------------------------------------------
+*/
+(function () {
+  const menuBtn = document.getElementById("mobile-menu-btn");
+  const menuPanel = document.getElementById("mobile-menu");
+  const menuIcon = document.getElementById("mobile-menu-icon");
+
+  if (!menuBtn || !menuPanel) return;
+
+  function closeMenu() {
+    menuPanel.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.setAttribute("aria-label", "Open menu");
+    menuIcon.textContent = "menu";
+  }
+
+  menuBtn.addEventListener("click", () => {
+    const isOpen = menuPanel.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", String(isOpen));
+    menuBtn.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
+    menuIcon.textContent = isOpen ? "close" : "menu";
+  });
+
+  menuPanel.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", closeMenu);
+  });
+
+  // Close menu when the viewport is resized to desktop
+  window.addEventListener("resize", () => {
+    if (window.innerWidth >= 768) closeMenu();
+  });
+})();
+
+/*
+|--------------------------------------------------------------------------
+| RENDER HELPERS
+|--------------------------------------------------------------------------
+*/
+const escapeHTML = (value = "") => String(value).replace(/[&<>"']/g, char => ({
+  "&": "&amp;",
+  "<": "&lt;",
+  ">": "&gt;",
+  '"': "&quot;",
+  "'": "&#039;"
+}[char]));
+
+const renderTags = (items = []) => items.map(item => `
+  <span class="px-2.5 py-1 rounded-sm bg-surface-container border border-outline-variant font-mono text-mono-sm text-on-surface-variant">
+    ${escapeHTML(item)}
+  </span>
+`).join("");
+
+/*
+|--------------------------------------------------------------------------
+| RENDER SKILLS
+|--------------------------------------------------------------------------
+*/
+document.getElementById("skills-grid").innerHTML =
+  PORTFOLIO_DATA.skills.map(group => `
+    <article class="p-gutter-lg rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-9 h-9 rounded-DEFAULT bg-surface-container border border-outline-variant flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-primary text-lg">${escapeHTML(group.icon)}</span>
+        </span>
+        <h3 class="font-headline text-headline-sm text-on-surface">${escapeHTML(group.category)}</h3>
+      </div>
+      <div class="flex flex-wrap gap-2 sm:gap-gutter-sm">
+        ${group.items.map(item => `
+          <span class="inline-flex items-center px-3 py-1.5 rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant font-mono text-mono-sm hover:border-primary/50 hover:text-on-surface transition-colors">
+            ${escapeHTML(item)}
+          </span>
+        `).join("")}
+      </div>
+    </article>
+  `).join("");
+
+/*
+|--------------------------------------------------------------------------
+| RENDER PROJECTS
+|--------------------------------------------------------------------------
+*/
+document.getElementById("projects-grid").innerHTML =
+  PORTFOLIO_DATA.projects.map(project => `
+    <article class="flex flex-col justify-between rounded-md bg-surface-container-low border border-outline-variant overflow-hidden hover:border-outline transition-colors">
+      <div>
+        <div class="relative overflow-hidden border-b border-outline-variant bg-surface-container-lowest">
+          <img
+            src="${escapeHTML(project.image)}"
+            alt="${escapeHTML(project.title)} preview"
+            class="w-full h-48 sm:h-56 object-cover"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-mono text-mono-sm text-primary uppercase">
+              ${escapeHTML(project.number)} - ${escapeHTML(project.category)}
+            </span>
+          </div>
+          <h3 class="font-headline text-headline-sm text-on-surface">${escapeHTML(project.title)}</h3>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty">${escapeHTML(project.description)}</p>
+          <div class="flex flex-wrap gap-1.5 pt-1">${renderTags(project.tech)}</div>
+        </div>
+      </div>
+
+      <footer class="px-gutter-lg py-gutter-md border-t border-outline-variant bg-surface-container-lowest flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-4">
+          ${project.liveUrl ? `
+            <a href="${escapeHTML(project.liveUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-label text-label-sm text-on-surface-variant hover:text-on-surface">
+              <span class="material-symbols-outlined text-base">open_in_new</span>
+              <span>Live Preview</span>
+            </a>
+          ` : ""}
+          ${project.sourceUrl ? `
+            <a href="${escapeHTML(project.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-label text-label-sm text-on-surface-variant hover:text-on-surface">
+              <span class="material-symbols-outlined text-base">code</span>
+              <span>Source Code</span>
+            </a>
+          ` : ""}
+        </div>
+
+        <button type="button" data-project-action="case-study" data-project-id="${escapeHTML(project.id)}" class="inline-flex items-center gap-1 font-label text-label-sm text-primary hover:underline">
+          <span>Case Study</span>
+          <span class="material-symbols-outlined text-base">arrow_forward</span>
+        </button>
+      </footer>
+    </article>
+  `).join("");
+
+/*
+|--------------------------------------------------------------------------
+| RENDER EXPERIENCE
+|--------------------------------------------------------------------------
+*/
+document.getElementById("experience-timeline").innerHTML =
+  PORTFOLIO_DATA.experience.map(org => `
+    <article class="relative p-gutter-lg rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-md">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-gutter-md border-b border-outline-variant pb-gutter-sm">
+        <h3 class="font-headline text-headline-sm text-on-surface">${escapeHTML(org.company)}</h3>
+        <span class="font-mono text-mono-sm text-outline">${escapeHTML(org.location)}</span>
+      </div>
+
+      ${org.summary ? `<p class="font-body text-body-md text-on-surface-variant text-pretty">${escapeHTML(org.summary)}</p>` : ""}
+
+      <div class="flex flex-col gap-gutter-lg">
+        ${org.positions.map(position => `
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 sm:gap-gutter-md">
+              <h4 class="font-title text-title-md text-primary">${escapeHTML(position.title)}</h4>
+              <span class="font-mono text-mono-sm text-on-surface-variant">${escapeHTML(position.period)}</span>
+            </div>
+
+            <ul class="list-disc pl-5 flex flex-col gap-1 text-body-md text-on-surface-variant">
+              ${position.responsibilities.map(item => `<li>${escapeHTML(item)}</li>`).join("")}
+            </ul>
+
+            <p class="font-body text-body-sm text-on-surface">${escapeHTML(position.achievements)}</p>
+            <div class="flex flex-wrap gap-1.5 pt-1">${renderTags(position.tech)}</div>
+          </div>
+        `).join("")}
+      </div>
+    </article>
+  `).join("");
+
+/*
+|--------------------------------------------------------------------------
+| RENDER SERVICES
+|--------------------------------------------------------------------------
+*/
+document.getElementById("services-grid").innerHTML =
+  PORTFOLIO_DATA.services.map(service => `
+    <article class="p-gutter-lg rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-md hover:border-outline transition-colors">
+      <span class="w-10 h-10 rounded-DEFAULT bg-surface-container border border-outline-variant flex items-center justify-center">
+        <span class="material-symbols-outlined text-primary text-xl">${escapeHTML(service.icon)}</span>
+      </span>
+      <div class="flex flex-col gap-gutter-xs">
+        <h3 class="font-headline text-headline-sm text-on-surface">${escapeHTML(service.title)}</h3>
+        <p class="font-body text-body-md text-on-surface-variant text-pretty">${escapeHTML(service.desc)}</p>
+      </div>
+    </article>
+  `).join("");
+
+/*
+|--------------------------------------------------------------------------
+| PROJECT CASE STUDY MODAL
+|--------------------------------------------------------------------------
+*/
+const projectModal = document.getElementById("project-modal");
+
+function openProjectModal(projectId) {
+  const project = PORTFOLIO_DATA.projects.find(item => item.id === projectId);
+  if (!project) return;
+
+  document.getElementById("modal-category").textContent =
+    `${project.number} - ${project.category}`;
+
+  document.getElementById("modal-title").textContent = project.title;
+
+  const modalImage = document.getElementById("modal-image");
+  modalImage.src = project.image;
+  modalImage.alt = `${project.title} project image`;
+
+  document.getElementById("modal-role").textContent = project.role;
+  document.getElementById("modal-tech").innerHTML = renderTags(project.tech);
+  document.getElementById("modal-overview").textContent = project.overview;
+  document.getElementById("modal-problem").textContent = project.problem;
+  document.getElementById("modal-solution").textContent = project.solution;
+  document.getElementById("modal-implementation").textContent = project.implementation;
+  document.getElementById("modal-outcomes").textContent = project.outcomes;
+
+  projectModal.classList.remove("hidden");
+  document.body.style.overflow = "hidden";
+
+  document.getElementById("modal-close-btn").focus();
+}
+
+function closeProjectModal() {
+  projectModal.classList.add("hidden");
+  document.body.style.overflow = "";
+}
+
+document.getElementById("projects-grid").addEventListener("click", event => {
+  const trigger = event.target.closest('[data-project-action="case-study"]');
+  if (!trigger) return;
+
+  openProjectModal(trigger.dataset.projectId);
+});
+
+document.getElementById("modal-close-btn").addEventListener("click", closeProjectModal);
+
+projectModal.addEventListener("click", event => {
+  if (event.target === projectModal) closeProjectModal();
+});
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && !projectModal.classList.contains("hidden")) {
+    closeProjectModal();
+  }
+});
+
+/*
+|--------------------------------------------------------------------------
+| CV DOWNLOAD
+|--------------------------------------------------------------------------
+*/
+document.getElementById("cv-download-btn").addEventListener("click", () => {
+  if (!SITE_CONFIG.cvUrl) {
+    showToast("Add your CV PDF URL in SITE_CONFIG to enable the download.");
+    return;
+  }
+
+  const link = document.createElement("a");
+  link.href = SITE_CONFIG.cvUrl;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.download = "Michael-Resume.pdf";
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+});
+
+/*
+|--------------------------------------------------------------------------
+| CONTACT DETAILS & SOCIAL LINKS
+|--------------------------------------------------------------------------
+*/
+function configureExternalLink(elementId, url) {
+  const element = document.getElementById(elementId);
+
+  if (url) {
+    element.href = url;
+    element.classList.remove("hidden");
+  } else {
+    element.removeAttribute("href");
+    element.classList.add("opacity-50");
+    element.setAttribute("aria-disabled", "true");
+    element.addEventListener("click", event => event.preventDefault());
+  }
+}
+
+const emailElement = document.getElementById("contact-email");
+
+if (SITE_CONFIG.email) {
+  emailElement.href = `mailto:${SITE_CONFIG.email}`;
+  emailElement.textContent = SITE_CONFIG.email;
+} else {
+  emailElement.removeAttribute("href");
+  emailElement.textContent = "Add your email in SITE_CONFIG";
+  emailElement.classList.add("text-outline");
+}
+
+configureExternalLink("github-link", SITE_CONFIG.github);
+configureExternalLink("linkedin-link", SITE_CONFIG.linkedin);
+
+/*
+|--------------------------------------------------------------------------
+| CONTACT FORM
+|--------------------------------------------------------------------------
+*/
+document.getElementById("contact-form").addEventListener("submit", event => {
+  event.preventDefault();
+
+  const form = event.currentTarget;
+  const feedback = document.getElementById("form-feedback");
+
+  const name = document.getElementById("field-name").value.trim();
+  const senderEmail = document.getElementById("field-email").value.trim();
+  const subject = document.getElementById("field-subject").value.trim();
+  const projectType = document.getElementById("field-type").value;
+  const message = document.getElementById("field-message").value.trim();
+
+  if (!form.reportValidity()) return;
+
+  if (!SITE_CONFIG.email) {
+    feedback.textContent = "Please configure your contact email in SITE_CONFIG before using the contact form.";
+    feedback.className = "p-gutter-md rounded-DEFAULT text-body-sm font-body bg-error-container text-on-error-container";
+    return;
+  }
+
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  if (!emailPattern.test(senderEmail)) {
+    feedback.textContent = "Please enter a valid email address.";
+    feedback.className = "p-gutter-md rounded-DEFAULT text-body-sm font-body bg-error-container text-on-error-container";
+    return;
+  }
+
+  const emailSubject = encodeURIComponent(`${subject} - ${projectType}`);
+  const emailBody = encodeURIComponent(
+    `Name: ${name}\n` +
+    `Email: ${senderEmail}\n` +
+    `Project Type: ${projectType}\n\n` +
+    `Message:\n${message}`
+  );
+
+  const mailtoUrl =
+    `mailto:${SITE_CONFIG.email}?subject=${emailSubject}&body=${emailBody}`;
+
+  feedback.textContent = "Your email application is being opened with your message. Please review and send it from there.";
+  feedback.className = "p-gutter-md rounded-DEFAULT text-body-sm font-body bg-surface-container border border-success/50 text-success";
+
+  window.location.href = mailtoUrl;
+});
+
+/*
+|--------------------------------------------------------------------------
+| TOAST
+|--------------------------------------------------------------------------
+*/
+let toastTimeout;
+
+function showToast(message) {
+  const toast = document.getElementById("toast");
+  toast.textContent = message;
+  toast.classList.remove("hidden");
+
+  clearTimeout(toastTimeout);
+  toastTimeout = setTimeout(() => {
+    toast.classList.add("hidden");
+  }, 3500);
+}
+
+/*
+|--------------------------------------------------------------------------
+| FOOTER YEAR
+|--------------------------------------------------------------------------
+*/
+document.getElementById("copyright-year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
